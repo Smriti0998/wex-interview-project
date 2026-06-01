@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WexPurchaseExchange.Api", "src\WexPurchaseExchange.Api\WexPurchaseExchange.Api.csproj", "{32F43A0B-852E-4F9E-833F-E8853E8F411D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WexPurchaseExchange.Tests", "tests\WexPurchaseExchange.Tests\WexPurchaseExchange.Tests.csproj", "{227D71FD-E412-4D57-A61B-9FD7F2078735}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{32F43A0B-852E-4F9E-833F-E8853E8F411D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{32F43A0B-852E-4F9E-833F-E8853E8F411D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{32F43A0B-852E-4F9E-833F-E8853E8F411D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{32F43A0B-852E-4F9E-833F-E8853E8F411D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{227D71FD-E412-4D57-A61B-9FD7F2078735}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{227D71FD-E412-4D57-A61B-9FD7F2078735}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{227D71FD-E412-4D57-A61B-9FD7F2078735}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{227D71FD-E412-4D57-A61B-9FD7F2078735}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
